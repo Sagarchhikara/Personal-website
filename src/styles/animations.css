@@ -1,0 +1,39 @@
+/* ============================================================
+   KEYFRAME ANIMATIONS (non-Framer helpers)
+   ============================================================ */
+
+/* Gentle heartbeat used on small hearts */
+@keyframes softbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+}
+.softbeat { animation: softbeat 1.8s ease-in-out infinite; }
+
+/* Scroll indicator bob */
+@keyframes bob {
+  0%, 100% { transform: translateY(0); opacity: 0.7; }
+  50% { transform: translateY(6px); opacity: 1; }
+}
+.bob { animation: bob 2.2s ease-in-out infinite; }
+
+/* Slow float for decorative scatter */
+@keyframes floaty {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(6deg); }
+}
+.floaty { animation: floaty 6s ease-in-out infinite; }
+
+/* Photo strip marquee */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.strip-track.playing { animation: marquee 40s linear infinite; }
+.strip-track.paused { animation-play-state: paused; }
+
+/* Twinkle for tiny sparkles */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.8); }
+  50% { opacity: 0.9; transform: scale(1.1); }
+}
+.twinkle { animation: twinkle 3s ease-in-out infinite; }
